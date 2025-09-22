@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumaraguru Institutions - Product Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- Replace this placeholder with your KI Logo -->
+<img src="/kilogo.png" alt="kii" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#products" class="nav-link">Products</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Innovative Engineering Solutions</h1>
+                <p class="hero-description">Discover our cutting-edge products in robotics, drones, and radio communication technology</p>
+                <!-- <button class="cta-button" onclick="scrollToProducts()">Explore Products</button> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="products-grid">
+                <!-- RC Nitro Car -->
+                <div class="product-card" data-category="rc">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/163407/toy-car-toy-red-163407.jpeg?auto=compress&cs=tinysrgb&w=400" alt="RC Nitro Car">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">RC Nitro Car (1/8 Scale)</h3>
+                        <p class="product-description">A radio-controlled car powered by a nitro fuel engine, offering realistic sounds and high-speed off-road performance.</p>
+                    </div>
+                </div>
+
+                <!-- Handy (Walkie-talkie) -->
+                <div class="product-card" data-category="communication">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/1002638/pexels-photo-1002638.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Handy Walkie-talkie">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Handy (Walkie-talkie)</h3>
+                        <p class="product-description">A compact transmitter and receiver for seamless two-way amateur radio communication.</p>
+                    </div>
+                </div>
+
+                <!-- Line Follower Bot -->
+                <div class="product-card" data-category="robotics">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/8566526/pexels-photo-8566526.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Line Follower Bot">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Line Follower Bot</h3>
+                        <p class="product-description">A robot that continuously detects and follows a marked line on the ground, adjusting its movement in real-time to stay on the path.</p>
+                    </div>
+                </div>
+
+                <!-- Maze Solver Bot -->
+                <div class="product-card" data-category="robotics">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/8566475/pexels-photo-8566475.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Maze Solver Bot">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Maze Solver Bot</h3>
+                        <p class="product-description">A robot designed to navigate and find the shortest path through a maze, using sensor feedback and algorithms to map the environment and make real-time decisions.</p>
+                    </div>
+                </div>
+
+                <!-- AgriXcel -->
+                <div class="product-card" data-category="drones">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/442587/pexels-photo-442587.jpeg?auto=compress&cs=tinysrgb&w=400" alt="AgriXcel Drone">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">AgriXcel</h3>
+                        <p class="product-description">An autonomous agricultural drone that sprays crops at specific coordinates, reducing manual effort and ensuring precise application.</p>
+                    </div>
+                </div>
+
+                <!-- Copter 24 -->
+                <div class="product-card" data-category="drones">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/724921/pexels-photo-724921.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Copter 24 Drone">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Copter 24</h3>
+                        <p class="product-description">An autonomous drone designed to carry and drop payloads at specific locations, reducing human effort and ensuring timely delivery.</p>
+                    </div>
+                </div>
+
+                <!-- BESS -->
+
+                <div class="product-card" data-category="drones">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/724921/pexels-photo-724921.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Copter 24 Drone">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">BESS</h3>
+                        <p class="product-description">Our LFP Battery energy storage system offers a Powerful 2-kWhr capacity, providing a sample energy storage For Renewable applications. With advance LFP battery technology, our system ensures maximum energy efficiency, allowing you to optimize your energy usage and reduce wastage.</p>
+                    </div>
+                </div>
+                
+                <!-- Trike -->
+
+                <div class="product-card" data-category="drones">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/724921/pexels-photo-724921.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Copter 24 Drone">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Trike</h3>
+                        <p class="product-description">The Industrial Patrolling Trike is a compact, three-wheeled electric vehicle built for rapid, low-effort movement across large sites. Its lightweight frame and tight turning radius navigate narrow aisles and corridors with ease, while long-shift electric range supports nonstop patrols, inspections, and quick response.</p>
+                    </div>
+                </div>
+
+                <!-- BasketBall Robot -->
+
+                <div class="product-card" data-category="drones">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/724921/pexels-photo-724921.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Copter 24 Drone">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Basketball Robot</h3>
+                        <p class="product-description">A 50 kg autonomous basketball robot featuring a lightweight carbon fiber & honeycomb structure with vacuum-based jumping. Equipped with BLDC motors, servo motors, and an ESP32 controller for precise motion and wireless control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle" class="modal-title"></h2>
+                <span class="close-btn" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <p id="modalDescription" class="modal-description"></p>
+                    <div id="modalSpecs" class="modal-specs"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer"> 
+            <div class="footer-bottom">
+                <p>&copy; Kumaraguru Institutions.<br> All rights reserved.</p>
+            </div>   
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
